@@ -22,5 +22,5 @@ async def heh(ctx, count_heh = 5):
 async def emogi(ctx):
     await ctx.send("🤣")
 
-bot.run("MTUzNTcyNzE1NTE1NjIyNjA2OQ.G3Hd4J.CSo1JcpvPAxCSffOcfvmN51c4QEcmRUE-xnqyE")
+bot.run("")
 
